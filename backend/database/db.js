@@ -1,5 +1,5 @@
 const mongoose= require('mongoose');
-mongoose.connect("")
+mongoose.connect("mongodb+srv://tosharbhardwaj10:Toshar10@cluster0.4ubjx.mongodb.net/attryb")
 
 const userSchema = new Schema({
     name: {type: String, reqired: true},
