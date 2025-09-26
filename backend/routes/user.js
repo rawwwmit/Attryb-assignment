@@ -1,6 +1,6 @@
 const express = require('express')
 const router = express.Router();
-
+const User = require('../database/db')
 
 router.post("/createUser", async (req, res) => {
 
@@ -8,7 +8,7 @@ router.post("/createUser", async (req, res) => {
 
     const email = req.body.email;
     const password = req.body.password;
-    const role = req.body.role
+
 
     console.log(name)
 
@@ -17,7 +17,6 @@ router.post("/createUser", async (req, res) => {
             name: name,
             email: email,
             password: password,
-            role: role,
     
         })
         if (newUser) {
